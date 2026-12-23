@@ -8,7 +8,10 @@
 
 ## 🎬 Dashboard Demo | 仪表盘演示
 
-<!-- 在这里拖入视频，GitHub 会自动生成播放器链接 -->
+
+https://github.com/user-attachments/assets/777594bc-0eef-4400-b8f3-923961d0c1f2
+
+
 
 ## English
 
