@@ -1,72 +1,113 @@
-# Pizza Sales Analysis | 披萨销售数据分析
+# 🍕 Pizza Sales Analysis | 披萨销售数据分析
 
 [English](#english) · [简体中文](#简体中文)
 
+## 📊 Dashboard Preview | 仪表盘预览
+
 ![Pizza Sales Dashboard](111.png)
 
-[▶ Watch the dashboard demo | 观看仪表盘演示](Pizza_Sales_Dashboard_Demo.mov.mov)
+## 🎬 Dashboard Demo | 仪表盘演示
+
+<!-- 在这里拖入视频，GitHub 会自动生成播放器链接 -->
 
 ## English
 
-### Overview
+### Project Overview
 
-Analyze a pizza store’s 2015 sales using MySQL and Excel. The project examines order trends, revenue by category and size, and best- and worst-selling pizzas.
+An end-to-end pizza sales analysis project using MySQL and Excel to explore 2015 sales data, identify order trends, analyze product performance, and build an interactive dashboard.
 
-### Dashboard
+### Tools
 
-The Excel dashboard includes five KPIs, weekday and hourly trends, sales breakdowns and product rankings. Selecting a date range on the timeline updates the connected PivotTables and dashboard visuals.
+- **MySQL** — KPI calculations, aggregation, filtering and ranking
+- **Excel** — PivotTables, charts, timelines and interactive dashboards
 
-### Full-year results
+### Key Metrics
 
 | Metric | Result |
 |---|---:|
-| Revenue | $817,860.05 |
-| Orders | 21,350 |
-| Pizzas sold | 49,574 |
-| Average order value | $38.31 |
-| Pizzas per order | 2.32 |
+| Total Revenue | $817,860.05 |
+| Total Orders | 21,350 |
+| Pizzas Sold | 49,574 |
+| Average Order Value | $38.31 |
+| Pizzas per Order | 2.32 |
 
-Friday was the busiest weekday (3,538 orders), and noon was the busiest hour (2,520 orders). Classic led categories by volume (14,888 pizzas). Large pizzas accounted for 45.89% of revenue. The Classic Deluxe sold the most (2,453), and the Brie Carre sold the least (490).
+### Key Findings
 
-### Reproduce
+- Friday was the busiest weekday with 3,538 orders.
+- Noon was the busiest hour with 2,520 orders.
+- Classic was the best-selling category with 14,888 pizzas.
+- Large pizzas generated 45.89% of total revenue.
+- Classic Deluxe was the best-selling pizza (2,453).
+- Brie Carre was the least-selling pizza (490).
 
-1. Import `pizza_sales.csv` into `pizza_project.pizza_sales` in MySQL. Use DATE for `order_date`, TIME for `order_time` and DECIMAL for prices.
-2. Run `pizza_sales_analysis.sql` in MySQL Workbench. Edit `@start_date` and `@end_date` to change the period. The end date is exclusive.
-3. Open the Excel workbook and use the timeline to explore different periods. WPS may display some Excel features differently.
+### Interactive Dashboard
+
+The Excel dashboard includes five KPIs, weekday and hourly trends, revenue breakdowns, and product rankings. Changing the timeline filter automatically updates connected PivotTables and dashboard charts.
+
+### How to Reproduce
+
+1. Import `pizza_sales.csv` into `pizza_project.pizza_sales` in MySQL.
+2. Run `pizza_sales_analysis.sql` in MySQL Workbench.
+3. Open `pizza项目的数据处理.xlsx` in Microsoft Excel.
+4. Select different date ranges using the dashboard timeline.
+
+---
 
 ## 简体中文
 
-### 项目介绍
+### 项目简介
 
-使用 MySQL 和 Excel 分析披萨店 2015 年销售数据，研究订单趋势、品类与尺寸营收分布，以及畅销和滞销产品。
+使用 MySQL 和 Excel 对披萨店 2015 年销售数据进行完整分析，研究订单趋势、产品表现和营收分布，并制作交互式销售仪表盘。
 
-### 仪表盘
+### 使用工具
 
-看板展示五项核心指标、星期和小时订单趋势、销售占比及产品排名。调整时间线的日期范围后，已连接的数据透视表和看板图表会联动更新。
+- **MySQL** — 核心指标计算、聚合查询、筛选及排名
+- **Excel** — 数据透视表、图表、时间线及交互式仪表盘
 
-### 全年结果
+### 核心指标
 
-总营收 **$817,860.05**，订单 **21,350** 单，售出 **49,574** 个披萨。平均订单金额 **$38.31**，每单平均 **2.32** 个披萨。
+| 指标 | 结果 |
+|---|---:|
+| 总营收 | $817,860.05 |
+| 总订单数 | 21,350 |
+| 披萨销量 | 49,574 |
+| 平均订单金额 | $38.31 |
+| 每单平均披萨数量 | 2.32 |
 
-周五订单最多（3,538 单），中午 12 点最忙（2,520 单）。Classic 品类销量最高（14,888 个），大号披萨贡献 45.89% 的营收。Classic Deluxe 销量最高（2,453 个），Brie Carre 最低（490 个）。
+### 主要发现
+
+- 周五订单量最高，共 3,538 单。
+- 中午 12 点最繁忙，共 2,520 单。
+- Classic 品类销量最高，共 14,888 个披萨。
+- 大号披萨贡献了 45.89% 的总营收。
+- Classic Deluxe 销量最高，共 2,453 个。
+- Brie Carre 销量最低，共 490 个。
+
+### 仪表盘交互
+
+仪表盘展示五项核心指标、订单趋势、营收占比和产品排名。选择不同的时间范围时，关联的数据透视表和图表会同步更新。
 
 ### 复现步骤
 
-1. 将 CSV 导入 MySQL 的 `pizza_project.pizza_sales` 表。日期、时间和价格字段分别使用 DATE、TIME 和 DECIMAL 类型。
-2. 在 MySQL Workbench 中运行 SQL 文件。修改 `@start_date` 和 `@end_date` 可筛选时间，结束日期不包含在统计范围内。
-3. 使用 Microsoft Excel 桌面版打开工作簿，通过时间线切换日期。WPS 可能无法完整显示部分 Excel 功能。
+1. 将 `pizza_sales.csv` 导入 MySQL 的 `pizza_project.pizza_sales` 表。
+2. 使用 MySQL Workbench 运行 `pizza_sales_analysis.sql`。
+3. 使用 Microsoft Excel 打开 `pizza项目的数据处理.xlsx`。
+4. 通过时间线切换日期，查看看板联动效果。
 
-## Project files | 项目文件
+---
+
+## 📁 Project Files | 项目文件
 
 | File | Description | 说明 |
 |---|---|---|
-| `pizza_sales.csv` | Source data | 原始销售数据 |
-| `pizza_sales_analysis.sql` | MySQL analysis | SQL 分析脚本 |
-| `pizza项目的数据处理.xlsx` | PivotTables and dashboard | 数据透视表与看板 |
-| `111.png` | Dashboard preview | 看板预览 |
-| `Pizza Background.jpg` | Background asset | 背景素材 |
-| `详细操作过程.pdf` | Project walkthrough | 操作复盘 |
-| `Pizza_Sales_Dashboard_Demo.mov.mov` | Timeline demo | 时间筛选联动演示 |
+| `pizza_sales.csv` | Source Data | 原始数据 |
+| `pizza_sales_analysis.sql` | SQL Analysis | SQL 分析脚本 |
+| `pizza项目的数据处理.xlsx` | Excel Dashboard | Excel 看板 |
+| `111.png` | Dashboard Preview | 看板预览 |
+| `Pizza Background.jpg` | Background Asset | 背景素材 |
+| `Pizza_Sales_Dashboard_Demo.mov.mov` | Video Demo | 演示视频 |
+| `详细操作过程.pdf` | Project Walkthrough | 操作复盘 |
 
-Orders use distinct `order_id`; pizza volume sums `quantity`.  
-订单数按 `order_id` 去重，披萨销量为 `quantity` 之和。
+**Note:** Orders are counted by distinct `order_id`. Pizza volume is the sum of `quantity`.
+
+**注：** 订单数按 `order_id` 去重计算，披萨销量为 `quantity` 之和。
